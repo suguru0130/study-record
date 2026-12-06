@@ -14,6 +14,8 @@ function App() {
   const onClickAdd = () => {
     if (studyContent === "" || studyTime === "" || studyTime === 0) {
       setError("入力されていない項目があります");
+    } else if (!Number.isInteger(Number(studyTime.trim()))) {
+      setError("学習時間は整数で入力してください")
     } else {
       const newRecords = [...records, { title: studyContent, time: studyTime }];
       setRecords(newRecords);
