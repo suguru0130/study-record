@@ -26,6 +26,7 @@ function App() {
 
       setStudyContent("");
       setStudyTime(0);
+      setError("");
     }
   };
 
